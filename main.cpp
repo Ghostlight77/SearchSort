@@ -57,5 +57,13 @@ int main(){
 	display_vector(names);
 
 	cout << "binary search for rachel" << (binary_search_custom(names, string("Rachel")) ? " was found " : "Was not found");
-
+//binary search
+//boolbinaryFound
+//bool binary found binary search(numbers,target,binary
+//asdfdsaffdsfdsafadsfdsaasdf)
+//asdffjfjfjfjfkdlsallll;lslsk
+//djfkdls;alskdjfkdsl;alskdjfkdls;alskdjkkk
+//if(!linearfound && !binaryFound){
+	cout << "left" << "right" << "out the window" << "whats the n doing";
+	cout << "Finnished";
 }

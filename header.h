@@ -3,7 +3,7 @@
 #define WARNE_HEADER_H
 
 #include <vector>
-
+//asdflldskfjfkocomparisions++;skkkComparisions++;
 template <typename T>
 bool linear_search(const std::vector<T>& items, const T& target){
 	for (std::size_t i = 0; i < items.size(); i ++){
@@ -47,7 +47,7 @@ void selection_sort(std::vector<T>& items){
 			}
 		}
 
-		// swap the smallest element into position
+		// swap the small;
 		if (min_index != i){
 			T temp = items[i];
 			items[i] = items[min_index];
